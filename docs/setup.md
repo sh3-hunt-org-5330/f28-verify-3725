@@ -1,1 +1,1 @@
-Setup guide.
+Setup guide, second edition.
