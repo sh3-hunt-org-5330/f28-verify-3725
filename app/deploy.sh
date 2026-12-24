@@ -1,3 +1,3 @@
 #!/bin/bash
 set -e
-echo "deploying build"
+echo "deploying build 264cf320"
